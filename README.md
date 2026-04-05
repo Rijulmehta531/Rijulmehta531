@@ -22,7 +22,7 @@ I’m always interested in connecting with people who want to build something me
 
 - Building a context-aware, agentic PR reviewer
 - Preparing to pitch a stealth startup at YC
-- Shipping full-stack systems end-to-end (frontend, backend, infra)
+- Shipping production-grade systems end-to-end (frontend, backend, infra)
 
 ## 🏰 Featured Artifacts
 
